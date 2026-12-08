@@ -2,7 +2,7 @@
 
 ## 1. Thông tin sinh viên
 
-- **Họ và tên:** Bùi Hải Dương
+- **Họ và tên:** Bùi Hải Đường
 - **Mã số sinh viên:** 1150080012
 - **Lớp:** CNTT1
 - **Học phần:** An toàn và Bảo mật thông tin
